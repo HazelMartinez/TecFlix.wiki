@@ -19,5 +19,5 @@
 
 ![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-17.png)
 
-https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-42.png
+![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-42.png)
 
