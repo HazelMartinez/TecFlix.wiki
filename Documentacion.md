@@ -10,3 +10,14 @@
 
 
 ![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Descomposicion%20de%20user%20story1.PNG)
+
+![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-13-36.png)
+
+![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-15-58.png)
+
+![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-08.png)
+
+![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-17.png)
+
+https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-42.png
+
