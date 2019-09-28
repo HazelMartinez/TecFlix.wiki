@@ -13,6 +13,10 @@
 
 ![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-13-36.png)
 
+**Modelo de dominio**
+![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2022-43-02.png)
+
+
 ![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-15-58.png)
 
 ![](https://github.com/HazelMartinez/TecFlix/blob/master/Imagenes/Captura%20de%20pantalla%20de%202019-09-27%2021-17-08.png)
